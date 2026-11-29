@@ -1,0 +1,5 @@
+{
+  "name": "retrieval-evidence-coverage",
+  "purpose": "Measure whether retrieved character spans cover all annotated evidence in a document",
+  "status": "reserved"
+}
