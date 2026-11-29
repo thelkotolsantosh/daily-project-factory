@@ -1,0 +1,5 @@
+{
+  "name": "vendor-invoice-reference-audit",
+  "purpose": "Identify reused vendor invoice references across distinct payable records despite formatting differences",
+  "status": "reserved"
+}
