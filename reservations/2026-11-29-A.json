@@ -1,5 +1,6 @@
 {
   "name": "retrieval-evidence-coverage",
   "purpose": "Measure whether retrieved character spans cover all annotated evidence in a document",
-  "status": "reserved"
+  "status": "created",
+  "initial_commit": "b8a9c1ffe210d060e0998483c283d17fba338e0c"
 }
