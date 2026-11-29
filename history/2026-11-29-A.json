@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "track": "A",
+  "category": "retrieval evaluation",
+  "name": "retrieval-evidence-coverage",
+  "url": "https://github.com/thelkotolsantosh/retrieval-evidence-coverage",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "cabbd39eb5c055057fc9706ad8459faaae7cc13e"
+}
