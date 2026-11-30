@@ -18,3 +18,4 @@
 | 2026-11-28 | B | ERP general ledger | [journal-balance-check](https://github.com/thelkotolsantosh/journal-balance-check) | Python | Python standard library | compileall passed | 4 passed locally | verified |
 | 2026-11-29 | A | retrieval evaluation | [retrieval-evidence-coverage](https://github.com/thelkotolsantosh/retrieval-evidence-coverage) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-11-29 | B | ERP accounts payable | [vendor-invoice-reference-audit](https://github.com/thelkotolsantosh/vendor-invoice-reference-audit) | Python | Python standard library | compileall passed | 4 passed locally | verified |
+| 2026-11-30 | A | machine learning | [probability-calibration-report](https://github.com/thelkotolsantosh/probability-calibration-report) | Python | Python standard library | compileall passed | 5 passed locally | verified |

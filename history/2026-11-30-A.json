@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "track": "A",
+  "category": "machine learning",
+  "name": "probability-calibration-report",
+  "url": "https://github.com/thelkotolsantosh/probability-calibration-report",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "10bc01c7d720c735c3e7b801bcf840e0059425a9"
+}
