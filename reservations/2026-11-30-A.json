@@ -1,5 +1,6 @@
 {
   "name": "probability-calibration-report",
   "purpose": "Compare binary model probabilities with observed event rates in reliability bins",
-  "status": "reserved"
+  "status": "created",
+  "initial_commit": "93786a282349497e08e71094530b45f8da9df28e"
 }
