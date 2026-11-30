@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "track": "B",
+  "category": "developer utility",
+  "name": "json-key-path-inventory",
+  "url": "https://github.com/thelkotolsantosh/json-key-path-inventory",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "039be20d155eafa3f075ed75c169fa755f182cea"
+}
