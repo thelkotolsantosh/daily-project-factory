@@ -1,5 +1,7 @@
 {
   "name": "json-key-path-inventory",
   "purpose": "Inventory nested JSON Lines field paths, observed types and record coverage",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "8e84f93a1364f268f13915ed96e0ec97767db57e",
+  "url": "https://github.com/thelkotolsantosh/json-key-path-inventory"
 }
