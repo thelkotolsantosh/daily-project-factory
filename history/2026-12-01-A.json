@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "track": "A",
+  "category": "NLP",
+  "name": "token-boundary-agreement",
+  "url": "https://github.com/thelkotolsantosh/token-boundary-agreement",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "4 passed locally",
+  "publication": "verified",
+  "commit": "a220bec2435fbd19f86760fa4f60634846369637"
+}
