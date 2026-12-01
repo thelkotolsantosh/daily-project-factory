@@ -1,5 +1,7 @@
 {
   "name": "supplier-delivery-scorecard",
   "purpose": "Measure supplier on-time delivery and overdue open orders at a reporting cutoff",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "406d16dce6d83304349a49f7e7ae5c04a614c8bc",
+  "url": "https://github.com/thelkotolsantosh/supplier-delivery-scorecard"
 }
