@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "track": "B",
+  "category": "ERP procurement",
+  "name": "supplier-delivery-scorecard",
+  "url": "https://github.com/thelkotolsantosh/supplier-delivery-scorecard",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "4 passed locally",
+  "publication": "verified",
+  "commit": "6033de4f29e4db6b198b254724eadbbb1aa602fa"
+}

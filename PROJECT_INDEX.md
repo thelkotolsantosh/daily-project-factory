@@ -21,3 +21,4 @@
 | 2026-11-30 | A | machine learning | [probability-calibration-report](https://github.com/thelkotolsantosh/probability-calibration-report) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-11-30 | B | developer utility | [json-key-path-inventory](https://github.com/thelkotolsantosh/json-key-path-inventory) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-12-01 | A | NLP | [token-boundary-agreement](https://github.com/thelkotolsantosh/token-boundary-agreement) | Python | Python standard library | compileall passed | 4 passed locally | verified |
+| 2026-12-01 | B | ERP procurement | [supplier-delivery-scorecard](https://github.com/thelkotolsantosh/supplier-delivery-scorecard) | Python | Python standard library | compileall passed | 4 passed locally | verified |
