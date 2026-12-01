@@ -1,0 +1,5 @@
+{
+  "name": "token-boundary-agreement",
+  "purpose": "Evaluate tokenization boundaries on paired segmentations of identical text",
+  "status": "reserved"
+}
