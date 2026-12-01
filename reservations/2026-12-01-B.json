@@ -1,0 +1,5 @@
+{
+  "name": "supplier-delivery-scorecard",
+  "purpose": "Measure supplier on-time delivery and overdue open orders at a reporting cutoff",
+  "status": "reserved"
+}
