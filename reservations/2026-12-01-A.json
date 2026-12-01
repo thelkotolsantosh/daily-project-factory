@@ -1,5 +1,7 @@
 {
   "name": "token-boundary-agreement",
   "purpose": "Evaluate tokenization boundaries on paired segmentations of identical text",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "4fd3831be9c144c41c358a9b85a660254e377d55",
+  "url": "https://github.com/thelkotolsantosh/token-boundary-agreement"
 }
