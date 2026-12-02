@@ -1,0 +1,5 @@
+{
+  "name": "grayscale-exposure-audit",
+  "purpose": "Measure endpoint clipping and tonal range in plain grayscale PGM images",
+  "status": "reserved"
+}
