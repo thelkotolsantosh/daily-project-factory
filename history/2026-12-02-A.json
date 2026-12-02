@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "track": "A",
+  "category": "computer vision",
+  "name": "grayscale-exposure-audit",
+  "url": "https://github.com/thelkotolsantosh/grayscale-exposure-audit",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "4 passed locally",
+  "publication": "verified",
+  "commit": "f57c40144578195524791f3cfd7ab350bb96d68e"
+}
