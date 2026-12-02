@@ -1,5 +1,7 @@
 {
   "name": "grayscale-exposure-audit",
   "purpose": "Measure endpoint clipping and tonal range in plain grayscale PGM images",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "16bf44cd1b153dac333eb16295dc20989fc229a8",
+  "url": "https://github.com/thelkotolsantosh/grayscale-exposure-audit"
 }
