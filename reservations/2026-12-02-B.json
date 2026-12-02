@@ -1,7 +1,8 @@
 {
   "name": "shift-coverage-gaps",
   "purpose": "Find unstaffed intervals inside a daily service window from scheduled shifts",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "0e2362300e108f2f69a74f3b0518206ad251cdde",
-  "url": "https://github.com/thelkotolsantosh/shift-coverage-gaps"
+  "url": "https://github.com/thelkotolsantosh/shift-coverage-gaps",
+  "commit": "b8df5337f92954c00edda7389b314fa89ddc5266"
 }
