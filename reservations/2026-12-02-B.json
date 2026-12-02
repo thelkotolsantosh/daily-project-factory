@@ -1,0 +1,5 @@
+{
+  "name": "shift-coverage-gaps",
+  "purpose": "Find unstaffed intervals inside a daily service window from scheduled shifts",
+  "status": "reserved"
+}
