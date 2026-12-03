@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "track": "B",
+  "category": "ERP inventory",
+  "name": "lot-expiry-pick-plan",
+  "url": "https://github.com/thelkotolsantosh/lot-expiry-pick-plan",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "a6d0a8bd0e9473ac133daa5fdc940b1e297e0b77"
+}
