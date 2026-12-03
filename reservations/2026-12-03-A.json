@@ -1,7 +1,8 @@
 {
   "name": "relu-channel-activity",
   "purpose": "Identify inactive and sparsely firing ReLU channels from activation exports",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "7e266f98f0ff1dc489af88eb98bde978187cb662",
-  "url": "https://github.com/thelkotolsantosh/relu-channel-activity"
+  "url": "https://github.com/thelkotolsantosh/relu-channel-activity",
+  "commit": "593477e2e79ebad7670f4cd79c3c34b4045cc475"
 }

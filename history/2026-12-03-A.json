@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "track": "A",
+  "category": "deep learning",
+  "name": "relu-channel-activity",
+  "url": "https://github.com/thelkotolsantosh/relu-channel-activity",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "593477e2e79ebad7670f4cd79c3c34b4045cc475"
+}
