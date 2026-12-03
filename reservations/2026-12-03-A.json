@@ -1,0 +1,5 @@
+{
+  "name": "relu-channel-activity",
+  "purpose": "Identify inactive and sparsely firing ReLU channels from activation exports",
+  "status": "reserved"
+}
