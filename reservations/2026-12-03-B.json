@@ -1,0 +1,5 @@
+{
+  "name": "lot-expiry-pick-plan",
+  "purpose": "Plan first-expiring-first-out inventory picks and report shortages from a lot snapshot",
+  "status": "reserved"
+}
