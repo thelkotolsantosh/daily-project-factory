@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "track": "A",
+  "category": "Python automation",
+  "name": "annotation-vote-review",
+  "url": "https://github.com/thelkotolsantosh/annotation-vote-review",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "679d62fda37fd3102f8d327f34219b2cd983d09b"
+}

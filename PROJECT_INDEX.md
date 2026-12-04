@@ -26,3 +26,4 @@
 | 2026-12-02 | B | business application | [shift-coverage-gaps](https://github.com/thelkotolsantosh/shift-coverage-gaps) | Python | Python standard library | compileall passed | 4 passed locally | verified |
 | 2026-12-03 | A | deep learning | [relu-channel-activity](https://github.com/thelkotolsantosh/relu-channel-activity) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-12-03 | B | ERP inventory | [lot-expiry-pick-plan](https://github.com/thelkotolsantosh/lot-expiry-pick-plan) | Python | Python standard library | compileall passed | 5 passed locally | verified |
+| 2026-12-04 | A | Python automation | [annotation-vote-review](https://github.com/thelkotolsantosh/annotation-vote-review) | Python | Python standard library | compileall passed | 5 passed locally | verified |

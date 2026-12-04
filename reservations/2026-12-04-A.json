@@ -1,7 +1,8 @@
 {
   "name": "annotation-vote-review",
   "purpose": "Build a review queue from independent categorical annotation votes",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "c36fbad95edb5360f9cd9abcbd20587ffdc492e9",
-  "url": "https://github.com/thelkotolsantosh/annotation-vote-review"
+  "url": "https://github.com/thelkotolsantosh/annotation-vote-review",
+  "commit": "679d62fda37fd3102f8d327f34219b2cd983d09b"
 }
