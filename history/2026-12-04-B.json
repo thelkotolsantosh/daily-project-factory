@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "track": "B",
+  "category": "database reporting",
+  "name": "customer-repeat-cohorts",
+  "url": "https://github.com/thelkotolsantosh/customer-repeat-cohorts",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "70f13516a9a74bced889cf30378c31cba7e01712"
+}

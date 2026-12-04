@@ -1,7 +1,8 @@
 {
   "name": "customer-repeat-cohorts",
   "purpose": "Report monthly repeat purchasing by first observed order cohort with explicit observation cutoff",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "89e9d424c5d8d3abed98b99d84fbe8f869b1665c",
-  "url": "https://github.com/thelkotolsantosh/customer-repeat-cohorts"
+  "url": "https://github.com/thelkotolsantosh/customer-repeat-cohorts",
+  "commit": "70f13516a9a74bced889cf30378c31cba7e01712"
 }
