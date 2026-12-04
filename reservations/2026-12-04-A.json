@@ -1,0 +1,5 @@
+{
+  "name": "annotation-vote-review",
+  "purpose": "Build a review queue from independent categorical annotation votes",
+  "status": "reserved"
+}
