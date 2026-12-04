@@ -1,0 +1,5 @@
+{
+  "name": "customer-repeat-cohorts",
+  "purpose": "Report monthly repeat purchasing by first observed order cohort with explicit observation cutoff",
+  "status": "reserved"
+}
