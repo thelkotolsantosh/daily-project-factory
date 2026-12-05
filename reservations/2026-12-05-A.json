@@ -1,5 +1,7 @@
 {
   "name": "shadow-prediction-parity",
   "purpose": "Compare production and shadow classifier labels by request ID and expose missing predictions and label transitions",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "f80ff0fe9c1789b9890b4638d62a268447fcf882",
+  "url": "https://github.com/thelkotolsantosh/shadow-prediction-parity"
 }
