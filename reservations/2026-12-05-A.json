@@ -1,0 +1,5 @@
+{
+  "name": "shadow-prediction-parity",
+  "purpose": "Compare production and shadow classifier labels by request ID and expose missing predictions and label transitions",
+  "status": "reserved"
+}
