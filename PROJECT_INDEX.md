@@ -29,3 +29,4 @@
 | 2026-12-04 | A | Python automation | [annotation-vote-review](https://github.com/thelkotolsantosh/annotation-vote-review) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-12-04 | B | database reporting | [customer-repeat-cohorts](https://github.com/thelkotolsantosh/customer-repeat-cohorts) | Python | Python and SQLite | compileall passed | 5 passed locally | verified |
 | 2026-12-05 | A | model deployment | [shadow-prediction-parity](https://github.com/thelkotolsantosh/shadow-prediction-parity) | Python | Python standard library | compileall passed | 5 passed locally | verified |
+| 2026-12-05 | B | ERP general ledger | [ledger-rollforward-review](https://github.com/thelkotolsantosh/ledger-rollforward-review) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |

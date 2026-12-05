@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "track": "B",
+  "category": "ERP general ledger",
+  "name": "ledger-rollforward-review",
+  "url": "https://github.com/thelkotolsantosh/ledger-rollforward-review",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "dd1e54909cdd859b9e42d5f8395b41787066306a"
+}
