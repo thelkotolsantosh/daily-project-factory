@@ -1,5 +1,7 @@
 {
   "name": "ledger-rollforward-review",
   "purpose": "Reconcile period-end account balances and detect broken opening balance carryforwards",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "cb6a961380ad5afa2d71f02d6e64eaff8a98ce35",
+  "url": "https://github.com/thelkotolsantosh/ledger-rollforward-review"
 }
