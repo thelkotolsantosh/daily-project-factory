@@ -1,0 +1,5 @@
+{
+  "name": "ledger-rollforward-review",
+  "purpose": "Reconcile period-end account balances and detect broken opening balance carryforwards",
+  "status": "reserved"
+}
