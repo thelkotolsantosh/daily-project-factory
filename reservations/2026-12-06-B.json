@@ -1,0 +1,5 @@
+{
+  "name": "supplier-statement-tieout",
+  "purpose": "Reconcile supplier statement open items against AP ledger balances by supplier, currency and document",
+  "status": "reserved"
+}
