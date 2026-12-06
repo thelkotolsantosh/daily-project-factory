@@ -31,3 +31,4 @@
 | 2026-12-05 | A | model deployment | [shadow-prediction-parity](https://github.com/thelkotolsantosh/shadow-prediction-parity) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-12-05 | B | ERP general ledger | [ledger-rollforward-review](https://github.com/thelkotolsantosh/ledger-rollforward-review) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |
 | 2026-12-06 | A | retrieval evaluation | [retrieval-judgment-queue](https://github.com/thelkotolsantosh/retrieval-judgment-queue) | Python | Python standard library | compileall passed | 6 passed locally | verified |
+| 2026-12-06 | B | ERP accounts payable | [supplier-statement-tieout](https://github.com/thelkotolsantosh/supplier-statement-tieout) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |

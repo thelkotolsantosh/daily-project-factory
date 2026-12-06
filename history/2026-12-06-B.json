@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "track": "B",
+  "category": "ERP accounts payable",
+  "name": "supplier-statement-tieout",
+  "url": "https://github.com/thelkotolsantosh/supplier-statement-tieout",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "457741e1491b1bc92f4155bb911bca8bfaf661f2"
+}
