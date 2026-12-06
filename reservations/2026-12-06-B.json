@@ -1,5 +1,7 @@
 {
   "name": "supplier-statement-tieout",
   "purpose": "Reconcile supplier statement open items against AP ledger balances by supplier, currency and document",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "dd3e1eab2ce27e40bc38e7c74a46367caf935ace",
+  "url": "https://github.com/thelkotolsantosh/supplier-statement-tieout"
 }
