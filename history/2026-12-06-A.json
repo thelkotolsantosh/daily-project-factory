@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "track": "A",
+  "category": "retrieval evaluation",
+  "name": "retrieval-judgment-queue",
+  "url": "https://github.com/thelkotolsantosh/retrieval-judgment-queue",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "c1ee3d1bb9d993a2cee263c8742922a35eece291"
+}

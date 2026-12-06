@@ -1,7 +1,8 @@
 {
   "name": "retrieval-judgment-queue",
   "purpose": "Pool ranked retrieval runs into a deduplicated queue of unjudged query-document pairs",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "bd4e24b8da993ce0c62494047838c001f3a1e459",
-  "url": "https://github.com/thelkotolsantosh/retrieval-judgment-queue"
+  "url": "https://github.com/thelkotolsantosh/retrieval-judgment-queue",
+  "commit": "c1ee3d1bb9d993a2cee263c8742922a35eece291"
 }
