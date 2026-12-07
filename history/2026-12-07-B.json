@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "track": "B",
+  "category": "developer utility",
+  "name": "markdown-anchor-check",
+  "url": "https://github.com/thelkotolsantosh/markdown-anchor-check",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "0c42527c2a2b6bccbcd07fe175eafaf230da5f94"
+}

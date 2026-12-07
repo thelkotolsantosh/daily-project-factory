@@ -33,3 +33,4 @@
 | 2026-12-06 | A | retrieval evaluation | [retrieval-judgment-queue](https://github.com/thelkotolsantosh/retrieval-judgment-queue) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-06 | B | ERP accounts payable | [supplier-statement-tieout](https://github.com/thelkotolsantosh/supplier-statement-tieout) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |
 | 2026-12-07 | A | machine learning | [paired-classifier-disagreements](https://github.com/thelkotolsantosh/paired-classifier-disagreements) | Python | Python standard library | compileall passed | 5 passed locally | verified |
+| 2026-12-07 | B | developer utility | [markdown-anchor-check](https://github.com/thelkotolsantosh/markdown-anchor-check) | Python | Python standard library | compileall passed | 6 passed locally | verified |
