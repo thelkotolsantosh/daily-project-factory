@@ -1,5 +1,7 @@
 {
   "name": "markdown-anchor-check",
   "purpose": "Find stale same-document links to plain Markdown headings, with source line numbers",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "bdb832c13a915b822d4c6364c7967dc2b9b6388e",
+  "url": "https://github.com/thelkotolsantosh/markdown-anchor-check"
 }
