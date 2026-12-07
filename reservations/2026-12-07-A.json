@@ -1,0 +1,5 @@
+{
+  "name": "paired-classifier-disagreements",
+  "purpose": "Compare two classifiers on paired labeled cases and summarize regressions, fixes and shared mistakes by slice",
+  "status": "reserved"
+}
