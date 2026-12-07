@@ -1,7 +1,8 @@
 {
   "name": "paired-classifier-disagreements",
   "purpose": "Compare two classifiers on paired labeled cases and summarize regressions, fixes and shared mistakes by slice",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "ead88528cd67e4ad13275d541eb3f8435a6a138d",
-  "url": "https://github.com/thelkotolsantosh/paired-classifier-disagreements"
+  "url": "https://github.com/thelkotolsantosh/paired-classifier-disagreements",
+  "commit": "df49b81ffa8dc4a58546773b218d7f1713a7bbcf"
 }

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "track": "A",
+  "category": "machine learning",
+  "name": "paired-classifier-disagreements",
+  "url": "https://github.com/thelkotolsantosh/paired-classifier-disagreements",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "df49b81ffa8dc4a58546773b218d7f1713a7bbcf"
+}
