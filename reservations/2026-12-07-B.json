@@ -1,0 +1,5 @@
+{
+  "name": "markdown-anchor-check",
+  "purpose": "Find stale same-document links to plain Markdown headings, with source line numbers",
+  "status": "reserved"
+}
