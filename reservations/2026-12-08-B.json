@@ -1,0 +1,5 @@
+{
+  "name": "purchase-price-variance-review",
+  "purpose": "Compare invoiced unit prices to approved PO lines and quantify signed price variance for procurement review",
+  "status": "reserved"
+}
