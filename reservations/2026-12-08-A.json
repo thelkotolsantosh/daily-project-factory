@@ -1,0 +1,5 @@
+{
+  "name": "entity-span-score",
+  "purpose": "Score named entity extraction against labeled character spans and list exact-match errors",
+  "status": "reserved"
+}
