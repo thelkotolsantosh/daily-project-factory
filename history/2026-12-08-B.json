@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "track": "B",
+  "category": "ERP procurement",
+  "name": "purchase-price-variance-review",
+  "url": "https://github.com/thelkotolsantosh/purchase-price-variance-review",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "b99ca5f8b67bf592f286cdc94c24d2e5d6b9bb74"
+}
