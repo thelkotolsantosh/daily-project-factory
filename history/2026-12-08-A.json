@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "track": "A",
+  "category": "NLP",
+  "name": "entity-span-score",
+  "url": "https://github.com/thelkotolsantosh/entity-span-score",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "294c96353097dfa610139fb6dbdd34373aaa6c4e"
+}

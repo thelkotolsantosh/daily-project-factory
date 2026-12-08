@@ -1,7 +1,8 @@
 {
   "name": "entity-span-score",
   "purpose": "Score named entity extraction against labeled character spans and list exact-match errors",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "6402ebcbf6c7f608409f23edc8228ff37467ce74",
-  "url": "https://github.com/thelkotolsantosh/entity-span-score"
+  "url": "https://github.com/thelkotolsantosh/entity-span-score",
+  "commit": "294c96353097dfa610139fb6dbdd34373aaa6c4e"
 }
