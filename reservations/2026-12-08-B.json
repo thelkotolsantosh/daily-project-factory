@@ -1,5 +1,7 @@
 {
   "name": "purchase-price-variance-review",
   "purpose": "Compare invoiced unit prices to approved PO lines and quantify signed price variance for procurement review",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "73bdf5f125f042bba468e6e2dafd61ee3579c98a",
+  "url": "https://github.com/thelkotolsantosh/purchase-price-variance-review"
 }
