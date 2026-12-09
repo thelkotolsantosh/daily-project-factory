@@ -1,0 +1,5 @@
+{
+  "name": "annotation-crop-retention",
+  "purpose": "Audit crop augmentation recipes by measuring retained bounding-box area and remapping visible labels into crop coordinates",
+  "status": "reserved"
+}
