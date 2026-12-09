@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09",
+  "track": "A",
+  "category": "computer vision",
+  "name": "annotation-crop-retention",
+  "url": "https://github.com/thelkotolsantosh/annotation-crop-retention",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "e3fc6c11af20eff2cddccda7276ab8b0dfb024bf"
+}

@@ -1,7 +1,8 @@
 {
   "name": "annotation-crop-retention",
   "purpose": "Audit crop augmentation recipes by measuring retained bounding-box area and remapping visible labels into crop coordinates",
-  "status": "reserved",
+  "status": "verified",
   "initial_commit": "b5203fd13a2b1ea19105885ed8cfd7c886c9ede6",
-  "url": "https://github.com/thelkotolsantosh/annotation-crop-retention"
+  "url": "https://github.com/thelkotolsantosh/annotation-crop-retention",
+  "commit": "e3fc6c11af20eff2cddccda7276ab8b0dfb024bf"
 }

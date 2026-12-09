@@ -36,3 +36,4 @@
 | 2026-12-07 | B | developer utility | [markdown-anchor-check](https://github.com/thelkotolsantosh/markdown-anchor-check) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-08 | A | NLP | [entity-span-score](https://github.com/thelkotolsantosh/entity-span-score) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-08 | B | ERP procurement | [purchase-price-variance-review](https://github.com/thelkotolsantosh/purchase-price-variance-review) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |
+| 2026-12-09 | A | computer vision | [annotation-crop-retention](https://github.com/thelkotolsantosh/annotation-crop-retention) | Python | Python standard library | compileall passed | 6 passed locally | verified |
