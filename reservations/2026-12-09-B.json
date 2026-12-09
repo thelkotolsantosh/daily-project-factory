@@ -3,6 +3,7 @@
   "track": "B",
   "name": "rental-capacity-calendar",
   "purpose": "Identify rental stock shortfalls across date intervals from booked quantities.",
-  "status": "initialized",
-  "initial_commit": "3122c6565d3add859171c48fd2f840a729d2efd3"
+  "status": "verified",
+  "initial_commit": "3122c6565d3add859171c48fd2f840a729d2efd3",
+  "commit": "43dbe9ad96d293e94c5d2f19e7e65330c8e5a69e"
 }

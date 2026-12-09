@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09",
+  "track": "B",
+  "category": "business application",
+  "name": "rental-capacity-calendar",
+  "url": "https://github.com/thelkotolsantosh/rental-capacity-calendar",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "43dbe9ad96d293e94c5d2f19e7e65330c8e5a69e"
+}
