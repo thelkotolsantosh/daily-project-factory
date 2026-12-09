@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "track": "B",
+  "name": "rental-capacity-calendar",
+  "purpose": "Identify rental stock shortfalls across date intervals from booked quantities.",
+  "status": "reserved"
+}
