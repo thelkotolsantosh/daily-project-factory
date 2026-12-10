@@ -3,5 +3,6 @@
   "track": "A",
   "name": "conv-field-tracer",
   "purpose": "Trace output length, receptive field and sampling stride through a sequential convolution stack.",
-  "status": "reserved"
+  "status": "initialized",
+  "initial_commit": "01e2b76b015addacadf80215696ce4ec86f42e6b"
 }
