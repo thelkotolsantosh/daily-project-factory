@@ -39,3 +39,4 @@
 | 2026-12-09 | A | computer vision | [annotation-crop-retention](https://github.com/thelkotolsantosh/annotation-crop-retention) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-09 | B | business application | [rental-capacity-calendar](https://github.com/thelkotolsantosh/rental-capacity-calendar) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-10 | A | deep learning | [conv-field-tracer](https://github.com/thelkotolsantosh/conv-field-tracer) | Python | Python standard library | compileall passed | 4 passed locally | verified |
+| 2026-12-10 | B | ERP inventory | [quarantine-stock-register](https://github.com/thelkotolsantosh/quarantine-stock-register) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |

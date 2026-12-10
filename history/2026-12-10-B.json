@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "track": "B",
+  "category": "ERP inventory",
+  "name": "quarantine-stock-register",
+  "url": "https://github.com/thelkotolsantosh/quarantine-stock-register",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "7dc36e473810be590e9884ef4c5ff946d70f283b"
+}

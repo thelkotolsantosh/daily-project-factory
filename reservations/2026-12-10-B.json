@@ -3,6 +3,7 @@
   "track": "B",
   "name": "quarantine-stock-register",
   "purpose": "Track held, released and scrapped inventory by lot using replay-safe inspection events.",
-  "status": "initialized",
-  "initial_commit": "4da46d578d4882d17bb95b079b4139d590fe91e5"
+  "status": "verified",
+  "initial_commit": "4da46d578d4882d17bb95b079b4139d590fe91e5",
+  "commit": "7dc36e473810be590e9884ef4c5ff946d70f283b"
 }
