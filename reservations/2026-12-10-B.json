@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-10",
+  "track": "B",
+  "name": "quarantine-stock-register",
+  "purpose": "Track held, released and scrapped inventory by lot using replay-safe inspection events.",
+  "status": "reserved"
+}
