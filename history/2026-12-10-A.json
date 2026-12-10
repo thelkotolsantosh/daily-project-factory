@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "track": "A",
+  "category": "deep learning",
+  "name": "conv-field-tracer",
+  "url": "https://github.com/thelkotolsantosh/conv-field-tracer",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "4 passed locally",
+  "publication": "verified",
+  "commit": "88d9be595d83bfef87b80466bbd756875eddc804"
+}
