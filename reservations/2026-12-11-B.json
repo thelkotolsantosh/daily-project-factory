@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-11",
+  "track": "B",
+  "name": "service-ticket-reopen-report",
+  "purpose": "Report reopened service tickets and closure cycles from ordered status histories with SQLite window functions.",
+  "status": "reserved"
+}
