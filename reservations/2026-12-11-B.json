@@ -3,6 +3,7 @@
   "track": "B",
   "name": "service-ticket-reopen-report",
   "purpose": "Report reopened service tickets and closure cycles from ordered status histories with SQLite window functions.",
-  "status": "initialized",
-  "initial_commit": "6728b19d19069107004d8b0219f3bc97f50d9413"
+  "status": "verified",
+  "initial_commit": "6728b19d19069107004d8b0219f3bc97f50d9413",
+  "commit": "08e87458c47120b081ed765bc667bfd66ba0ca7c"
 }

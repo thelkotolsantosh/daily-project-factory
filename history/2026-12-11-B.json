@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-11",
+  "track": "B",
+  "category": "database reporting",
+  "name": "service-ticket-reopen-report",
+  "url": "https://github.com/thelkotolsantosh/service-ticket-reopen-report",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "08e87458c47120b081ed765bc667bfd66ba0ca7c"
+}
