@@ -3,5 +3,6 @@
   "track": "A",
   "name": "sequence-padding-budget",
   "purpose": "Plan variable-length sequence batches under a padded token budget and compare input-order and length-sorted packing.",
-  "status": "reserved"
+  "status": "initialized",
+  "initial_commit": "231b9f9b13dd7f8b8b85978fb7b08fedb7d03019"
 }
