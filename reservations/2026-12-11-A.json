@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-11",
+  "track": "A",
+  "name": "sequence-padding-budget",
+  "purpose": "Plan variable-length sequence batches under a padded token budget and compare input-order and length-sorted packing.",
+  "status": "reserved"
+}
