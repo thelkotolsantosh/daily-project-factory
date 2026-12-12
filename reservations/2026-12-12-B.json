@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-12",
+  "track": "B",
+  "name": "cost-center-allocation-preview",
+  "purpose": "Preview balanced cost-center reclassification lines using exact largest-remainder allocation in minor currency units.",
+  "status": "reserved"
+}
