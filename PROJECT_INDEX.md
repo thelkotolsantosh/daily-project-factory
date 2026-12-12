@@ -42,3 +42,4 @@
 | 2026-12-10 | B | ERP inventory | [quarantine-stock-register](https://github.com/thelkotolsantosh/quarantine-stock-register) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |
 | 2026-12-11 | A | Python automation | [sequence-padding-budget](https://github.com/thelkotolsantosh/sequence-padding-budget) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-11 | B | database reporting | [service-ticket-reopen-report](https://github.com/thelkotolsantosh/service-ticket-reopen-report) | Python | Python and SQLite | compileall passed | 6 passed locally | verified |
+| 2026-12-12 | A | model deployment | [canary-error-budget](https://github.com/thelkotolsantosh/canary-error-budget) | Python | Python standard library | compileall passed | 6 passed locally | verified |

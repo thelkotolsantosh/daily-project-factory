@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-12",
+  "track": "A",
+  "category": "model deployment",
+  "name": "canary-error-budget",
+  "url": "https://github.com/thelkotolsantosh/canary-error-budget",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "f1d87f1fbb965a4695c6fd0defd6df79adf78aa7"
+}

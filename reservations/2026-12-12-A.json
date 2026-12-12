@@ -3,6 +3,7 @@
   "track": "A",
   "name": "canary-error-budget",
   "purpose": "Calculate the maximum candidate model traffic share compatible with an observed request error budget.",
-  "status": "initialized",
-  "initial_commit": "ce5ccac706a0a00e0b1e6f76d15b18adb5140474"
+  "status": "verified",
+  "initial_commit": "ce5ccac706a0a00e0b1e6f76d15b18adb5140474",
+  "commit": "f1d87f1fbb965a4695c6fd0defd6df79adf78aa7"
 }
