@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-12",
+  "track": "A",
+  "name": "canary-error-budget",
+  "purpose": "Calculate the maximum candidate model traffic share compatible with an observed request error budget.",
+  "status": "reserved"
+}
