@@ -3,6 +3,7 @@
   "track": "B",
   "name": "cost-center-allocation-preview",
   "purpose": "Preview balanced cost-center reclassification lines using exact largest-remainder allocation in minor currency units.",
-  "status": "reserved",
-  "initial_commit": "797ea0031f55ad6243f0bfc1237451d307b94411"
+  "status": "verified",
+  "initial_commit": "797ea0031f55ad6243f0bfc1237451d307b94411",
+  "commit": "9f3660947d0b7edd4eed73c8bbbd4437b7cdf481"
 }

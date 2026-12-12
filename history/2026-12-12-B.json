@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-12",
+  "track": "B",
+  "category": "ERP general ledger",
+  "name": "cost-center-allocation-preview",
+  "url": "https://github.com/thelkotolsantosh/cost-center-allocation-preview",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "5 passed locally",
+  "publication": "verified",
+  "commit": "9f3660947d0b7edd4eed73c8bbbd4437b7cdf481"
+}
