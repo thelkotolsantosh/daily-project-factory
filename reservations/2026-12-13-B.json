@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-13",
+  "track": "B",
+  "name": "ap-discount-window",
+  "purpose": "Preview early payment discount eligibility and net amounts for an invoice batch on a proposed payment date.",
+  "status": "reserved"
+}
