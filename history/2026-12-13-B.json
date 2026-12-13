@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "track": "B",
+  "category": "ERP accounts payable",
+  "name": "ap-discount-window",
+  "url": "https://github.com/thelkotolsantosh/ap-discount-window",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "7 passed locally",
+  "publication": "verified",
+  "commit": "6929e16b0f4e5fe35b782f15720a375aab994e7e"
+}

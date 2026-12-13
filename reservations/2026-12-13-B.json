@@ -3,6 +3,7 @@
   "track": "B",
   "name": "ap-discount-window",
   "purpose": "Preview early payment discount eligibility and net amounts for an invoice batch on a proposed payment date.",
-  "status": "reserved",
-  "initial_commit": "48e0324a1fb9ef0ddb66610ed2ea7b8f393e18ad"
+  "status": "verified",
+  "initial_commit": "48e0324a1fb9ef0ddb66610ed2ea7b8f393e18ad",
+  "commit": "6929e16b0f4e5fe35b782f15720a375aab994e7e"
 }
