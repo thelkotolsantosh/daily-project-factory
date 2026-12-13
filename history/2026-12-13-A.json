@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "track": "A",
+  "category": "retrieval evaluation",
+  "name": "hybrid-fusion-benchmark",
+  "url": "https://github.com/thelkotolsantosh/hybrid-fusion-benchmark",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "c3b2ff9826af3c0ce451b77e2a2e262d0bb6d8c1"
+}

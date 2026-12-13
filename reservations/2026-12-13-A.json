@@ -3,6 +3,7 @@
   "track": "A",
   "name": "hybrid-fusion-benchmark",
   "purpose": "Compare reciprocal rank fusion with lexical and vector retrieval using judged recall at k.",
-  "status": "reserved",
-  "initial_commit": "906de5cf3d491259c9955ab0b14081cb6407cacb"
+  "status": "verified",
+  "initial_commit": "906de5cf3d491259c9955ab0b14081cb6407cacb",
+  "commit": "c3b2ff9826af3c0ce451b77e2a2e262d0bb6d8c1"
 }
