@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-14",
+  "track": "B",
+  "name": "locale-placeholder-check",
+  "purpose": "Compare named format fields across translated JSON messages before release.",
+  "status": "reserved"
+}
