@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-14",
+  "track": "A",
+  "name": "selective-prediction-audit",
+  "purpose": "Measure how many classification errors a fixed manual review budget captures while preserving confidence ties.",
+  "status": "reserved"
+}
