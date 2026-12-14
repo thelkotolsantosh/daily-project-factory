@@ -3,6 +3,7 @@
   "track": "A",
   "name": "selective-prediction-audit",
   "purpose": "Measure how many classification errors a fixed manual review budget captures while preserving confidence ties.",
-  "status": "reserved",
-  "initial_commit": "1c89a6fe7ddb5e81aed380f42d7397d6320fb22a"
+  "status": "verified",
+  "initial_commit": "1c89a6fe7ddb5e81aed380f42d7397d6320fb22a",
+  "commit": "aaefe79b829367c64d104100a9482ad238ca80b4"
 }

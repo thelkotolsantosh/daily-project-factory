@@ -46,3 +46,4 @@
 | 2026-12-12 | B | ERP general ledger | [cost-center-allocation-preview](https://github.com/thelkotolsantosh/cost-center-allocation-preview) | Python | Python standard library | compileall passed | 5 passed locally | verified |
 | 2026-12-13 | A | retrieval evaluation | [hybrid-fusion-benchmark](https://github.com/thelkotolsantosh/hybrid-fusion-benchmark) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-13 | B | ERP accounts payable | [ap-discount-window](https://github.com/thelkotolsantosh/ap-discount-window) | Python | Python and SQLite | compileall passed | 7 passed locally | verified |
+| 2026-12-14 | A | machine learning | [selective-prediction-audit](https://github.com/thelkotolsantosh/selective-prediction-audit) | Python | Python standard library | compileall passed | 6 passed locally | verified |

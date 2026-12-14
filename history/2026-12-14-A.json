@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-14",
+  "track": "A",
+  "category": "machine learning",
+  "name": "selective-prediction-audit",
+  "url": "https://github.com/thelkotolsantosh/selective-prediction-audit",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "6 passed locally",
+  "publication": "verified",
+  "commit": "aaefe79b829367c64d104100a9482ad238ca80b4"
+}
