@@ -3,6 +3,7 @@
   "track": "B",
   "name": "locale-placeholder-check",
   "purpose": "Compare named format fields across translated JSON messages before release.",
-  "status": "reserved",
-  "initial_commit": "c34d6610ffc7522fe93c4e0554f9bf62aecc5058"
+  "status": "verified",
+  "initial_commit": "c34d6610ffc7522fe93c4e0554f9bf62aecc5058",
+  "commit": "cbe9886660bca98c12b66c5e6801d26cd5d1423c"
 }
