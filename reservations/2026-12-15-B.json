@@ -3,5 +3,6 @@
   "track": "B",
   "name": "rfq-pack-cost-review",
   "purpose": "Compare supplier quotes after minimum quantities, pack rounding, freight and delivery constraints.",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "fd7e911070f13131fb8deca482da0cadb6738c6e"
 }
