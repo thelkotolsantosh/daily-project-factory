@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-15",
+  "track": "B",
+  "category": "ERP procurement",
+  "name": "rfq-pack-cost-review",
+  "url": "https://github.com/thelkotolsantosh/rfq-pack-cost-review",
+  "language": "Python",
+  "stack": "Python and SQLite",
+  "build": "compileall passed",
+  "tests": "8 passed locally",
+  "publication": "verified",
+  "commit": "117e69130f4d6aff725bc8541f86407b31a4e42e"
+}
