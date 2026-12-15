@@ -3,6 +3,7 @@
   "track": "A",
   "name": "ticket-phrase-shifts",
   "purpose": "Rank changes in two-word phrase prevalence between support ticket batches.",
-  "status": "reserved",
-  "initial_commit": "44eac7eb30e5d653317f27c9a9da53d273765cd9"
+  "status": "verified",
+  "initial_commit": "44eac7eb30e5d653317f27c9a9da53d273765cd9",
+  "commit": "8e38f7ed202f5e94b7f161e5952fc64b5bf9c245"
 }

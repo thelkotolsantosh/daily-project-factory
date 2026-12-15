@@ -48,3 +48,4 @@
 | 2026-12-13 | B | ERP accounts payable | [ap-discount-window](https://github.com/thelkotolsantosh/ap-discount-window) | Python | Python and SQLite | compileall passed | 7 passed locally | verified |
 | 2026-12-14 | A | machine learning | [selective-prediction-audit](https://github.com/thelkotolsantosh/selective-prediction-audit) | Python | Python standard library | compileall passed | 6 passed locally | verified |
 | 2026-12-14 | B | developer utility | [locale-placeholder-check](https://github.com/thelkotolsantosh/locale-placeholder-check) | Python | Python standard library | compileall passed | 7 passed locally | verified |
+| 2026-12-15 | A | NLP | [ticket-phrase-shifts](https://github.com/thelkotolsantosh/ticket-phrase-shifts) | Python | Python standard library | compileall passed | 8 passed locally | verified |

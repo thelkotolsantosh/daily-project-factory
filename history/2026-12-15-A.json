@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-15",
+  "track": "A",
+  "category": "NLP",
+  "name": "ticket-phrase-shifts",
+  "url": "https://github.com/thelkotolsantosh/ticket-phrase-shifts",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "8 passed locally",
+  "publication": "verified",
+  "commit": "8e38f7ed202f5e94b7f161e5952fc64b5bf9c245"
+}
