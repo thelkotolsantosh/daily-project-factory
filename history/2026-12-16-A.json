@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "track": "A",
+  "category": "computer vision",
+  "name": "letterbox-box-restore",
+  "url": "https://github.com/thelkotolsantosh/letterbox-box-restore",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "8 passed locally",
+  "publication": "verified",
+  "commit": "3577719cd0592ff7626755727a15c3516d8f69b2"
+}
