@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-16",
+  "track": "A",
+  "name": "letterbox-box-restore",
+  "purpose": "Map detector boxes back to source pixels after resizing and padding, with explicit padding-only flags.",
+  "status": "reserved"
+}
