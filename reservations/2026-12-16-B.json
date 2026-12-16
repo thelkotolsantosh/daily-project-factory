@@ -3,6 +3,7 @@
   "track": "B",
   "name": "renewal-notice-queue",
   "purpose": "Prioritize contract reviews by notice cutoff and earlier working day reminders.",
-  "status": "reserved",
-  "initial_commit": "0a238c4868c880c98ac3fc1456effe083d07ee24"
+  "status": "verified",
+  "initial_commit": "0a238c4868c880c98ac3fc1456effe083d07ee24",
+  "commit": "eee1df7c71bb0ef583f1e692ba01439032ba7106"
 }
