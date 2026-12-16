@@ -3,5 +3,6 @@
   "track": "A",
   "name": "letterbox-box-restore",
   "purpose": "Map detector boxes back to source pixels after resizing and padding, with explicit padding-only flags.",
-  "status": "reserved"
+  "status": "reserved",
+  "initial_commit": "462818de14cd66246f8db79ad8ed99b8b9ce5506"
 }
