@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-17",
+  "track": "A",
+  "name": "gradient-clip-replay",
+  "purpose": "Replay global norm clipping on per-layer gradient norms to estimate update attenuation.",
+  "status": "reserved"
+}
