@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-17",
+  "track": "B",
+  "repository": "warehouse-reorder-exception-board",
+  "purpose": "A lightweight Python inventory planning utility that flags SKUs whose projected stock falls below reorder points, explains the demand and lead-time calculation, and exports a replenishment action list.",
+  "status": "reserved",
+  "category": "ERP inventory",
+  "reserved_against_head": "73e11fde78dbb5777914fc8931eb7e22e4b7e2a0"
+}
