@@ -3,5 +3,6 @@
   "track": "A",
   "name": "gradient-clip-replay",
   "purpose": "Replay global norm clipping on per-layer gradient norms to estimate update attenuation.",
-  "status": "reserved"
+  "status": "created",
+  "initial_commit": "b549f7dbc9d25253b41dcba55c834e583de6ee2e"
 }
