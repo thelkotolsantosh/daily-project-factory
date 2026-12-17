@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17",
+  "track": "A",
+  "category": "deep learning",
+  "name": "gradient-clip-replay",
+  "url": "https://github.com/thelkotolsantosh/gradient-clip-replay",
+  "language": "Python",
+  "stack": "Python standard library",
+  "build": "compileall passed",
+  "tests": "7 passed locally",
+  "publication": "verified",
+  "commit": "242267b5bf84c9a571d5ac031f33daba361e26bf"
+}
