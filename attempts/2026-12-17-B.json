@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-17",
+  "track": "B",
+  "repository": "warehouse-reorder-exception-board",
+  "stage": "repository_creation",
+  "status": "blocked",
+  "error": "The connected GitHub toolset exposes repository read and file/commit operations but no repository-creation operation; no signed-in browser control is available in this run. Publication cannot proceed without creating the required new public repository.",
+  "local_validation": "compileall passed; 6/6 unit tests passed; sample executed successfully; exactly 25 FAQ entries validated.",
+  "retry": "Resume after authorized GitHub repository creation capability or signed-in browser control is available. Do not create a substitute repository or modify unrelated repositories."
+}
