@@ -3,7 +3,8 @@
   "track": "A",
   "repository": "embedding-drift-sentinel",
   "purpose": "A dependency-free Python utility that compares reference and live embedding batches using cosine-distance summaries, norm drift, and per-dimension distribution shifts, then emits an actionable JSON report.",
-  "status": "reserved",
+  "status": "blocked",
   "category": "retrieval evaluation",
-  "reserved_against_head": "c209db893e64eaf7ac48c54a0970d4ec45e5e6f5"
+  "reserved_against_head": "c209db893e64eaf7ac48c54a0970d4ec45e5e6f5",
+  "blocker": "Project implemented and validated locally; publishing is blocked because the available GitHub connector exposes no repository-creation operation and no signed-in browser control is available in this run."
 }
